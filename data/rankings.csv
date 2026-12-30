@@ -1,0 +1,43 @@
+task_slug,task_name,rank,tool_name,tool_slug,tool_url,task_url
+vibe-coding,Best for Vibe Coding,1,Cursor (now Grok Build),cursor,https://rankedbytask.com/tools/cursor,https://rankedbytask.com/best/vibe-coding
+vibe-coding,Best for Vibe Coding,2,Claude Code,claude-code,https://rankedbytask.com/tools/claude-code,https://rankedbytask.com/best/vibe-coding
+vibe-coding,Best for Vibe Coding,3,OpenAI Codex,openai-codex,https://rankedbytask.com/tools/openai-codex,https://rankedbytask.com/best/vibe-coding
+vibe-coding,Best for Vibe Coding,4,GitHub Copilot,github-copilot,https://rankedbytask.com/tools/github-copilot,https://rankedbytask.com/best/vibe-coding
+vibe-coding,Best for Vibe Coding,5,Replit Agent,replit,https://rankedbytask.com/tools/replit,https://rankedbytask.com/best/vibe-coding
+video,Best for Video,1,Runway,runway,https://rankedbytask.com/tools/runway,https://rankedbytask.com/best/video
+video,Best for Video,2,Kling,kling,https://rankedbytask.com/tools/kling,https://rankedbytask.com/best/video
+video,Best for Video,3,Luma,luma,https://rankedbytask.com/tools/luma,https://rankedbytask.com/best/video
+video,Best for Video,4,Google Veo,google-veo,https://rankedbytask.com/tools/google-veo,https://rankedbytask.com/best/video
+video,Best for Video,5,Pika,pika,https://rankedbytask.com/tools/pika,https://rankedbytask.com/best/video
+agent-builder,Best Agent Builder,1,n8n,n8n,https://rankedbytask.com/tools/n8n,https://rankedbytask.com/best/agent-builder
+agent-builder,Best Agent Builder,2,LangGraph,langgraph,https://rankedbytask.com/tools/langgraph,https://rankedbytask.com/best/agent-builder
+agent-builder,Best Agent Builder,3,Dust,dust,https://rankedbytask.com/tools/dust,https://rankedbytask.com/best/agent-builder
+agent-builder,Best Agent Builder,4,CrewAI,crewai,https://rankedbytask.com/tools/crewai,https://rankedbytask.com/best/agent-builder
+agent-builder,Best Agent Builder,5,Relevance AI,relevance-ai,https://rankedbytask.com/tools/relevance-ai,https://rankedbytask.com/best/agent-builder
+writing,Best for Writing,1,Claude,claude,https://rankedbytask.com/tools/claude,https://rankedbytask.com/best/writing
+writing,Best for Writing,2,ChatGPT,chatgpt,https://rankedbytask.com/tools/chatgpt,https://rankedbytask.com/best/writing
+writing,Best for Writing,3,Gemini,gemini,https://rankedbytask.com/tools/gemini,https://rankedbytask.com/best/writing
+writing,Best for Writing,4,Grammarly,grammarly,https://rankedbytask.com/tools/grammarly,https://rankedbytask.com/best/writing
+writing,Best for Writing,5,Notion AI,notion-ai,https://rankedbytask.com/tools/notion-ai,https://rankedbytask.com/best/writing
+images,Best for Images,1,Midjourney,midjourney,https://rankedbytask.com/tools/midjourney,https://rankedbytask.com/best/images
+images,Best for Images,2,Flux,flux,https://rankedbytask.com/tools/flux,https://rankedbytask.com/best/images
+images,Best for Images,3,ChatGPT,chatgpt,https://rankedbytask.com/tools/chatgpt,https://rankedbytask.com/best/images
+images,Best for Images,4,Adobe Firefly,adobe-firefly,https://rankedbytask.com/tools/adobe-firefly,https://rankedbytask.com/best/images
+images,Best for Images,5,Ideogram,ideogram,https://rankedbytask.com/tools/ideogram,https://rankedbytask.com/best/images
+research,Best for Research,1,Perplexity,perplexity,https://rankedbytask.com/tools/perplexity,https://rankedbytask.com/best/research
+research,Best for Research,2,NotebookLM,notebooklm,https://rankedbytask.com/tools/notebooklm,https://rankedbytask.com/best/research
+research,Best for Research,3,Elicit,elicit,https://rankedbytask.com/tools/elicit,https://rankedbytask.com/best/research
+research,Best for Research,4,Consensus,consensus,https://rankedbytask.com/tools/consensus,https://rankedbytask.com/best/research
+research,Best for Research,5,ChatGPT,chatgpt,https://rankedbytask.com/tools/chatgpt,https://rankedbytask.com/best/research
+podcast-editing,Best for Podcast Editing,1,Descript,descript,https://rankedbytask.com/tools/descript,https://rankedbytask.com/best/podcast-editing
+podcast-editing,Best for Podcast Editing,2,Riverside,riverside,https://rankedbytask.com/tools/riverside,https://rankedbytask.com/best/podcast-editing
+podcast-editing,Best for Podcast Editing,3,Auphonic,auphonic,https://rankedbytask.com/tools/auphonic,https://rankedbytask.com/best/podcast-editing
+podcast-editing,Best for Podcast Editing,4,Cleanvoice,cleanvoice,https://rankedbytask.com/tools/cleanvoice,https://rankedbytask.com/best/podcast-editing
+ai-voice,Best for AI Voice,1,ElevenLabs,elevenlabs,https://rankedbytask.com/tools/elevenlabs,https://rankedbytask.com/best/ai-voice
+ai-voice,Best for AI Voice,2,WellSaid,wellsaid,https://rankedbytask.com/tools/wellsaid,https://rankedbytask.com/best/ai-voice
+ai-voice,Best for AI Voice,3,Murf,murf,https://rankedbytask.com/tools/murf,https://rankedbytask.com/best/ai-voice
+ai-voice,Best for AI Voice,4,Cartesia,cartesia,https://rankedbytask.com/tools/cartesia,https://rankedbytask.com/best/ai-voice
+logo-design,Best for Logo Design,1,Looka,looka,https://rankedbytask.com/tools/looka,https://rankedbytask.com/best/logo-design
+logo-design,Best for Logo Design,2,LOGO.com,logo-com,https://rankedbytask.com/tools/logo-com,https://rankedbytask.com/best/logo-design
+logo-design,Best for Logo Design,3,Brandmark,brandmark,https://rankedbytask.com/tools/brandmark,https://rankedbytask.com/best/logo-design
+logo-design,Best for Logo Design,4,Canva,canva,https://rankedbytask.com/tools/canva,https://rankedbytask.com/best/logo-design

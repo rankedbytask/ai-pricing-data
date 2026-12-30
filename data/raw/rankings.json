@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-06",
+  "attribution": "Reuse with attribution to rankedbytask.com.",
+  "tasks": [
+    {
+      "slug": "vibe-coding",
+      "name": "Best for Vibe Coding",
+      "tools": [
+        {
+          "name": "Cursor (now Grok Build)",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/cursor",
+          "taskUrl": "https://rankedbytask.com/best/vibe-coding"
+        },
+        {
+          "name": "Claude Code",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/claude-code",
+          "taskUrl": "https://rankedbytask.com/best/vibe-coding"
+        },
+        {
+          "name": "OpenAI Codex",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/openai-codex",
+          "taskUrl": "https://rankedbytask.com/best/vibe-coding"
+        },
+        {
+          "name": "GitHub Copilot",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/github-copilot",
+          "taskUrl": "https://rankedbytask.com/best/vibe-coding"
+        },
+        {
+          "name": "Replit Agent",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/replit",
+          "taskUrl": "https://rankedbytask.com/best/vibe-coding"
+        }
+      ]
+    },
+    {
+      "slug": "video",
+      "name": "Best for Video",
+      "tools": [
+        {
+          "name": "Runway",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/runway",
+          "taskUrl": "https://rankedbytask.com/best/video"
+        },
+        {
+          "name": "Kling",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/kling",
+          "taskUrl": "https://rankedbytask.com/best/video"
+        },
+        {
+          "name": "Luma",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/luma",
+          "taskUrl": "https://rankedbytask.com/best/video"
+        },
+        {
+          "name": "Google Veo",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/google-veo",
+          "taskUrl": "https://rankedbytask.com/best/video"
+        },
+        {
+          "name": "Pika",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/pika",
+          "taskUrl": "https://rankedbytask.com/best/video"
+        }
+      ]
+    },
+    {
+      "slug": "agent-builder",
+      "name": "Best Agent Builder",
+      "tools": [
+        {
+          "name": "n8n",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/n8n",
+          "taskUrl": "https://rankedbytask.com/best/agent-builder"
+        },
+        {
+          "name": "LangGraph",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/langgraph",
+          "taskUrl": "https://rankedbytask.com/best/agent-builder"
+        },
+        {
+          "name": "Dust",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/dust",
+          "taskUrl": "https://rankedbytask.com/best/agent-builder"
+        },
+        {
+          "name": "CrewAI",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/crewai",
+          "taskUrl": "https://rankedbytask.com/best/agent-builder"
+        },
+        {
+          "name": "Relevance AI",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/relevance-ai",
+          "taskUrl": "https://rankedbytask.com/best/agent-builder"
+        }
+      ]
+    },
+    {
+      "slug": "writing",
+      "name": "Best for Writing",
+      "tools": [
+        {
+          "name": "Claude",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/claude",
+          "taskUrl": "https://rankedbytask.com/best/writing"
+        },
+        {
+          "name": "ChatGPT",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/chatgpt",
+          "taskUrl": "https://rankedbytask.com/best/writing"
+        },
+        {
+          "name": "Gemini",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/gemini",
+          "taskUrl": "https://rankedbytask.com/best/writing"
+        },
+        {
+          "name": "Grammarly",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/grammarly",
+          "taskUrl": "https://rankedbytask.com/best/writing"
+        },
+        {
+          "name": "Notion AI",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/notion-ai",
+          "taskUrl": "https://rankedbytask.com/best/writing"
+        }
+      ]
+    },
+    {
+      "slug": "images",
+      "name": "Best for Images",
+      "tools": [
+        {
+          "name": "Midjourney",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/midjourney",
+          "taskUrl": "https://rankedbytask.com/best/images"
+        },
+        {
+          "name": "Flux",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/flux",
+          "taskUrl": "https://rankedbytask.com/best/images"
+        },
+        {
+          "name": "ChatGPT",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/chatgpt",
+          "taskUrl": "https://rankedbytask.com/best/images"
+        },
+        {
+          "name": "Adobe Firefly",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/adobe-firefly",
+          "taskUrl": "https://rankedbytask.com/best/images"
+        },
+        {
+          "name": "Ideogram",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/ideogram",
+          "taskUrl": "https://rankedbytask.com/best/images"
+        }
+      ]
+    },
+    {
+      "slug": "research",
+      "name": "Best for Research",
+      "tools": [
+        {
+          "name": "Perplexity",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/perplexity",
+          "taskUrl": "https://rankedbytask.com/best/research"
+        },
+        {
+          "name": "NotebookLM",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/notebooklm",
+          "taskUrl": "https://rankedbytask.com/best/research"
+        },
+        {
+          "name": "Elicit",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/elicit",
+          "taskUrl": "https://rankedbytask.com/best/research"
+        },
+        {
+          "name": "Consensus",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/consensus",
+          "taskUrl": "https://rankedbytask.com/best/research"
+        },
+        {
+          "name": "ChatGPT",
+          "rank": 5,
+          "toolUrl": "https://rankedbytask.com/tools/chatgpt",
+          "taskUrl": "https://rankedbytask.com/best/research"
+        }
+      ]
+    },
+    {
+      "slug": "podcast-editing",
+      "name": "Best for Podcast Editing",
+      "tools": [
+        {
+          "name": "Descript",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/descript",
+          "taskUrl": "https://rankedbytask.com/best/podcast-editing"
+        },
+        {
+          "name": "Riverside",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/riverside",
+          "taskUrl": "https://rankedbytask.com/best/podcast-editing"
+        },
+        {
+          "name": "Auphonic",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/auphonic",
+          "taskUrl": "https://rankedbytask.com/best/podcast-editing"
+        },
+        {
+          "name": "Cleanvoice",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/cleanvoice",
+          "taskUrl": "https://rankedbytask.com/best/podcast-editing"
+        }
+      ]
+    },
+    {
+      "slug": "ai-voice",
+      "name": "Best for AI Voice",
+      "tools": [
+        {
+          "name": "ElevenLabs",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/elevenlabs",
+          "taskUrl": "https://rankedbytask.com/best/ai-voice"
+        },
+        {
+          "name": "WellSaid",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/wellsaid",
+          "taskUrl": "https://rankedbytask.com/best/ai-voice"
+        },
+        {
+          "name": "Murf",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/murf",
+          "taskUrl": "https://rankedbytask.com/best/ai-voice"
+        },
+        {
+          "name": "Cartesia",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/cartesia",
+          "taskUrl": "https://rankedbytask.com/best/ai-voice"
+        }
+      ]
+    },
+    {
+      "slug": "logo-design",
+      "name": "Best for Logo Design",
+      "tools": [
+        {
+          "name": "Looka",
+          "rank": 1,
+          "toolUrl": "https://rankedbytask.com/tools/looka",
+          "taskUrl": "https://rankedbytask.com/best/logo-design"
+        },
+        {
+          "name": "LOGO.com",
+          "rank": 2,
+          "toolUrl": "https://rankedbytask.com/tools/logo-com",
+          "taskUrl": "https://rankedbytask.com/best/logo-design"
+        },
+        {
+          "name": "Brandmark",
+          "rank": 3,
+          "toolUrl": "https://rankedbytask.com/tools/brandmark",
+          "taskUrl": "https://rankedbytask.com/best/logo-design"
+        },
+        {
+          "name": "Canva",
+          "rank": 4,
+          "toolUrl": "https://rankedbytask.com/tools/canva",
+          "taskUrl": "https://rankedbytask.com/best/logo-design"
+        }
+      ]
+    }
+  ]
+}

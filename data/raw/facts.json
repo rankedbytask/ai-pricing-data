@@ -1,0 +1,943 @@
+{
+  "source": "https://rankedbytask.com",
+  "attribution": "Facts from Ranked By Task. Free to reuse. Please link back to https://rankedbytask.com/facts.",
+  "updated": "2026-12-13",
+  "facts": [
+    {
+      "tool": "Adobe Firefly",
+      "slug": "adobe-firefly",
+      "fact": "Monthly price",
+      "value": "$9.99",
+      "as_of": "2026-12-06",
+      "source_url": "https://www.adobe.com/products/firefly/plans.html",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Auphonic",
+      "slug": "auphonic",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://auphonic.com/pricing",
+      "page_url": "https://rankedbytask.com/best/podcast-editing"
+    },
+    {
+      "tool": "Auphonic",
+      "slug": "auphonic",
+      "fact": "Monthly price",
+      "value": "$13",
+      "as_of": "2026-12-07",
+      "source_url": "https://auphonic.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Auphonic",
+      "slug": "auphonic",
+      "fact": "Price when billed yearly",
+      "value": "$11",
+      "as_of": "2026-12-07",
+      "source_url": "https://auphonic.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Auphonic",
+      "slug": "auphonic",
+      "fact": "Rank",
+      "value": "#3 for Best for Podcast Editing",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/podcast-editing",
+      "page_url": "https://rankedbytask.com/best/podcast-editing"
+    },
+    {
+      "tool": "Brandmark",
+      "slug": "brandmark",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://brandmark.io/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Brandmark",
+      "slug": "brandmark",
+      "fact": "Rank",
+      "value": "#3 for Best for Logo Design",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/logo-design",
+      "page_url": "https://rankedbytask.com/best/logo-design"
+    },
+    {
+      "tool": "Canva",
+      "slug": "canva",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.canva.com/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Cartesia",
+      "slug": "cartesia",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://www.cartesia.ai/pricing",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    },
+    {
+      "tool": "Cartesia",
+      "slug": "cartesia",
+      "fact": "Monthly price",
+      "value": "$5",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.cartesia.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Cartesia",
+      "slug": "cartesia",
+      "fact": "Included usage",
+      "value": "Pro includes 100,000 credits a month. Sonic text to speech is 1 credit per character. The page describes a minute as about 750 to 800 credits, which is a range, so minutes are not priced from it.",
+      "as_of": "2026-12-09",
+      "source_url": "https://www.cartesia.ai/pricing",
+      "page_url": "https://rankedbytask.com/calculators/ai-voice-cost"
+    },
+    {
+      "tool": "ChatGPT",
+      "slug": "chatgpt",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://openai.com/chatgpt/pricing/",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "ChatGPT",
+      "slug": "chatgpt",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-07",
+      "source_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "ChatGPT",
+      "slug": "chatgpt",
+      "fact": "Rank",
+      "value": "#2 for Best for Writing",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/writing",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "ChatGPT",
+      "slug": "chatgpt",
+      "fact": "Rank",
+      "value": "#3 for Best for Images",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/images",
+      "page_url": "https://rankedbytask.com/best/images"
+    },
+    {
+      "tool": "Claude",
+      "slug": "claude",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://www.anthropic.com/pricing",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "Claude",
+      "slug": "claude",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-07",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Claude",
+      "slug": "claude",
+      "fact": "Price when billed yearly",
+      "value": "$17",
+      "as_of": "2026-12-07",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Claude",
+      "slug": "claude",
+      "fact": "Rank",
+      "value": "#1 for Best for Writing",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/writing",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-07",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Price when billed yearly",
+      "value": "$17",
+      "as_of": "2026-12-07",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Team price",
+      "value": "$25 per seat",
+      "as_of": "2026-12-09",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Team price when billed yearly",
+      "value": "$20 per seat",
+      "as_of": "2026-12-09",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Team size",
+      "value": "2 to 150 seats",
+      "as_of": "2026-12-09",
+      "source_url": "https://claude.com/pricing",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "fact": "Rank",
+      "value": "#2 for Best for Vibe Coding",
+      "as_of": "2026-10-29",
+      "source_url": "https://rankedbytask.com/best/vibe-coding",
+      "page_url": "https://rankedbytask.com/best/vibe-coding"
+    },
+    {
+      "tool": "Cleanvoice",
+      "slug": "cleanvoice",
+      "fact": "Monthly price",
+      "value": "$11",
+      "as_of": "2026-12-07",
+      "source_url": "https://cleanvoice.ai/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Consensus",
+      "slug": "consensus",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://consensus.app/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "CrewAI",
+      "slug": "crewai",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://crewai.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Cursor (now Grok Build)",
+      "slug": "cursor",
+      "fact": "Free tier",
+      "value": "Free",
+      "as_of": "2026-12-13",
+      "source_url": "https://grok.com/help/account-and-billing/pricing",
+      "page_url": "https://rankedbytask.com/best/vibe-coding"
+    },
+    {
+      "tool": "Cursor (now Grok Build)",
+      "slug": "cursor",
+      "fact": "Monthly price",
+      "value": "$8",
+      "as_of": "2026-12-13",
+      "source_url": "https://grok.com/help/account-and-billing/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Cursor (now Grok Build)",
+      "slug": "cursor",
+      "fact": "Rank",
+      "value": "#1 for Best for Vibe Coding",
+      "as_of": "2026-10-29",
+      "source_url": "https://rankedbytask.com/best/vibe-coding",
+      "page_url": "https://rankedbytask.com/best/vibe-coding"
+    },
+    {
+      "tool": "Descript",
+      "slug": "descript",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://www.descript.com/pricing",
+      "page_url": "https://rankedbytask.com/best/podcast-editing"
+    },
+    {
+      "tool": "Descript",
+      "slug": "descript",
+      "fact": "Monthly price",
+      "value": "$24",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.descript.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Descript",
+      "slug": "descript",
+      "fact": "Price when billed yearly",
+      "value": "$16",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.descript.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Descript",
+      "slug": "descript",
+      "fact": "Rank",
+      "value": "#1 for Best for Podcast Editing",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/podcast-editing",
+      "page_url": "https://rankedbytask.com/best/podcast-editing"
+    },
+    {
+      "tool": "Dust",
+      "slug": "dust",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://dust.tt/home/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Dust",
+      "slug": "dust",
+      "fact": "Rank",
+      "value": "#3 for Best Agent Builder",
+      "as_of": "2026-10-19",
+      "source_url": "https://rankedbytask.com/best/agent-builder",
+      "page_url": "https://rankedbytask.com/best/agent-builder"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://elevenlabs.io/pricing",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "fact": "Monthly price",
+      "value": "$6",
+      "as_of": "2026-12-07",
+      "source_url": "https://elevenlabs.io/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "fact": "Price when billed yearly",
+      "value": "$5",
+      "as_of": "2026-12-07",
+      "source_url": "https://elevenlabs.io/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "fact": "Included usage",
+      "value": "Starter includes 30,000 credits a month. On the website, text to speech uses 1 credit per character. A minute allowance is not published.",
+      "as_of": "2026-12-09",
+      "source_url": "https://elevenlabs.io/pricing",
+      "page_url": "https://rankedbytask.com/calculators/ai-voice-cost"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "fact": "Rank",
+      "value": "#1 for Best for AI Voice",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/ai-voice",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    },
+    {
+      "tool": "Elicit",
+      "slug": "elicit",
+      "fact": "Price when billed yearly",
+      "value": "$11 per user",
+      "as_of": "2026-12-07",
+      "source_url": "https://elicit.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Elicit",
+      "slug": "elicit",
+      "fact": "Rank",
+      "value": "#3 for Best for Research",
+      "as_of": "2026-10-15",
+      "source_url": "https://rankedbytask.com/best/research",
+      "page_url": "https://rankedbytask.com/best/research"
+    },
+    {
+      "tool": "Flux",
+      "slug": "flux",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://bfl.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Flux",
+      "slug": "flux",
+      "fact": "Rank",
+      "value": "#2 for Best for Images",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/images",
+      "page_url": "https://rankedbytask.com/best/images"
+    },
+    {
+      "tool": "Gemini",
+      "slug": "gemini",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://gemini.google/about/",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "Gemini",
+      "slug": "gemini",
+      "fact": "Monthly price",
+      "value": "$4.99",
+      "as_of": "2026-12-05",
+      "source_url": "https://one.google.com/about/google-ai-plans/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Gemini",
+      "slug": "gemini",
+      "fact": "Rank",
+      "value": "#3 for Best for Writing",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/writing",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "GitHub Copilot",
+      "slug": "github-copilot",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://docs.github.com/en/copilot/get-started/plans",
+      "page_url": "https://rankedbytask.com/best/vibe-coding"
+    },
+    {
+      "tool": "GitHub Copilot",
+      "slug": "github-copilot",
+      "fact": "Monthly price",
+      "value": "$10",
+      "as_of": "2026-12-07",
+      "source_url": "https://github.com/features/copilot/plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "GitHub Copilot",
+      "slug": "github-copilot",
+      "fact": "Team price",
+      "value": "$19 per seat",
+      "as_of": "2026-12-09",
+      "source_url": "https://docs.github.com/en/copilot/about-github-copilot/subscription-plans-for-github-copilot",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "Google Veo",
+      "slug": "google-veo",
+      "fact": "Monthly price",
+      "value": "$4.99",
+      "as_of": "2026-12-05",
+      "source_url": "https://one.google.com/about/google-ai-plans/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Grammarly",
+      "slug": "grammarly",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://www.grammarly.com/plans",
+      "page_url": "https://rankedbytask.com/best/writing"
+    },
+    {
+      "tool": "Grammarly",
+      "slug": "grammarly",
+      "fact": "Monthly price",
+      "value": "$30",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.grammarly.com/plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Grammarly",
+      "slug": "grammarly",
+      "fact": "Price when billed yearly",
+      "value": "$12",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.grammarly.com/plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Ideogram",
+      "slug": "ideogram",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-06",
+      "source_url": "https://ideogram.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Ideogram",
+      "slug": "ideogram",
+      "fact": "Price when billed yearly",
+      "value": "$15",
+      "as_of": "2026-12-06",
+      "source_url": "https://ideogram.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Kling",
+      "slug": "kling",
+      "fact": "Price when billed yearly",
+      "value": "$6.60",
+      "as_of": "2026-12-05",
+      "source_url": "https://klingai.com/membership/membership-plan",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Kling",
+      "slug": "kling",
+      "fact": "Rank",
+      "value": "#2 for Best for Video",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/video",
+      "page_url": "https://rankedbytask.com/best/video"
+    },
+    {
+      "tool": "LangGraph",
+      "slug": "langgraph",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.langchain.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "LangGraph",
+      "slug": "langgraph",
+      "fact": "Rank",
+      "value": "#2 for Best Agent Builder",
+      "as_of": "2026-10-19",
+      "source_url": "https://rankedbytask.com/best/agent-builder",
+      "page_url": "https://rankedbytask.com/best/agent-builder"
+    },
+    {
+      "tool": "LOGO.com",
+      "slug": "logo-com",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://logo.com/logo-plans",
+      "page_url": "https://rankedbytask.com/best/logo-design"
+    },
+    {
+      "tool": "LOGO.com",
+      "slug": "logo-com",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://logo.com/logo-plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "LOGO.com",
+      "slug": "logo-com",
+      "fact": "Rank",
+      "value": "#2 for Best for Logo Design",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/logo-design",
+      "page_url": "https://rankedbytask.com/best/logo-design"
+    },
+    {
+      "tool": "Looka",
+      "slug": "looka",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-12",
+      "source_url": "https://looka.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Looka",
+      "slug": "looka",
+      "fact": "Rank",
+      "value": "#1 for Best for Logo Design",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/logo-design",
+      "page_url": "https://rankedbytask.com/best/logo-design"
+    },
+    {
+      "tool": "Luma",
+      "slug": "luma",
+      "fact": "Monthly price",
+      "value": "$30",
+      "as_of": "2026-12-05",
+      "source_url": "https://lumalabs.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Luma",
+      "slug": "luma",
+      "fact": "Price when billed yearly",
+      "value": "$25",
+      "as_of": "2026-12-05",
+      "source_url": "https://lumalabs.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Luma",
+      "slug": "luma",
+      "fact": "Rank",
+      "value": "#3 for Best for Video",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/video",
+      "page_url": "https://rankedbytask.com/best/video"
+    },
+    {
+      "tool": "Midjourney",
+      "slug": "midjourney",
+      "fact": "Monthly price",
+      "value": "$10",
+      "as_of": "2026-12-06",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Midjourney",
+      "slug": "midjourney",
+      "fact": "Price when billed yearly",
+      "value": "$8",
+      "as_of": "2026-12-06",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Midjourney",
+      "slug": "midjourney",
+      "fact": "Rank",
+      "value": "#1 for Best for Images",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/images",
+      "page_url": "https://rankedbytask.com/best/images"
+    },
+    {
+      "tool": "Murf",
+      "slug": "murf",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://murf.ai/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Murf",
+      "slug": "murf",
+      "fact": "Rank",
+      "value": "#3 for Best for AI Voice",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/ai-voice",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    },
+    {
+      "tool": "n8n",
+      "slug": "n8n",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://docs.n8n.io/hosting/",
+      "page_url": "https://rankedbytask.com/best/agent-builder"
+    },
+    {
+      "tool": "n8n",
+      "slug": "n8n",
+      "fact": "Monthly price",
+      "value": "$24",
+      "as_of": "2026-12-12",
+      "source_url": "https://n8n.io/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "n8n",
+      "slug": "n8n",
+      "fact": "Price when billed yearly",
+      "value": "$20",
+      "as_of": "2026-12-12",
+      "source_url": "https://n8n.io/pricing/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "n8n",
+      "slug": "n8n",
+      "fact": "Rank",
+      "value": "#1 for Best Agent Builder",
+      "as_of": "2026-10-19",
+      "source_url": "https://rankedbytask.com/best/agent-builder",
+      "page_url": "https://rankedbytask.com/best/agent-builder"
+    },
+    {
+      "tool": "NotebookLM",
+      "slug": "notebooklm",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://notebook.google/plans",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "NotebookLM",
+      "slug": "notebooklm",
+      "fact": "Rank",
+      "value": "#2 for Best for Research",
+      "as_of": "2026-10-15",
+      "source_url": "https://rankedbytask.com/best/research",
+      "page_url": "https://rankedbytask.com/best/research"
+    },
+    {
+      "tool": "Notion AI",
+      "slug": "notion-ai",
+      "fact": "Monthly price",
+      "value": "$12 per seat",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.notion.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Notion AI",
+      "slug": "notion-ai",
+      "fact": "Price when billed yearly",
+      "value": "$10 per seat",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.notion.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "slug": "openai-codex",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-07",
+      "source_url": "https://openai.com/codex/",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "slug": "openai-codex",
+      "fact": "Team price",
+      "value": "$25 per seat",
+      "as_of": "2026-12-09",
+      "source_url": "https://openai.com/business/chatgpt-pricing/",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "slug": "openai-codex",
+      "fact": "Team price when billed yearly",
+      "value": "$20 per seat",
+      "as_of": "2026-12-09",
+      "source_url": "https://openai.com/business/chatgpt-pricing/",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "slug": "openai-codex",
+      "fact": "Team size",
+      "value": "1 to 200 seats",
+      "as_of": "2026-12-09",
+      "source_url": "https://openai.com/business/chatgpt-pricing/",
+      "page_url": "https://rankedbytask.com/calculators/ai-coding-cost"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "slug": "openai-codex",
+      "fact": "Rank",
+      "value": "#3 for Best for Vibe Coding",
+      "as_of": "2026-10-29",
+      "source_url": "https://rankedbytask.com/best/vibe-coding",
+      "page_url": "https://rankedbytask.com/best/vibe-coding"
+    },
+    {
+      "tool": "Perplexity",
+      "slug": "perplexity",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.perplexity.ai/pro",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Perplexity",
+      "slug": "perplexity",
+      "fact": "Rank",
+      "value": "#1 for Best for Research",
+      "as_of": "2026-10-15",
+      "source_url": "https://rankedbytask.com/best/research",
+      "page_url": "https://rankedbytask.com/best/research"
+    },
+    {
+      "tool": "Pika",
+      "slug": "pika",
+      "fact": "Monthly price",
+      "value": "$10",
+      "as_of": "2026-12-05",
+      "source_url": "https://pika.art/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Pika",
+      "slug": "pika",
+      "fact": "Price when billed yearly",
+      "value": "$8",
+      "as_of": "2026-12-05",
+      "source_url": "https://pika.art/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Relevance AI",
+      "slug": "relevance-ai",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://relevanceai.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Replit Agent",
+      "slug": "replit",
+      "fact": "Monthly price",
+      "value": "$20",
+      "as_of": "2026-12-07",
+      "source_url": "https://replit.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Replit Agent",
+      "slug": "replit",
+      "fact": "Price when billed yearly",
+      "value": "$18",
+      "as_of": "2026-12-07",
+      "source_url": "https://replit.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Riverside",
+      "slug": "riverside",
+      "fact": "Monthly price",
+      "value": "$29",
+      "as_of": "2026-12-07",
+      "source_url": "https://riverside.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Riverside",
+      "slug": "riverside",
+      "fact": "Price when billed yearly",
+      "value": "$24",
+      "as_of": "2026-12-07",
+      "source_url": "https://riverside.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Riverside",
+      "slug": "riverside",
+      "fact": "Rank",
+      "value": "#2 for Best for Podcast Editing",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/podcast-editing",
+      "page_url": "https://rankedbytask.com/best/podcast-editing"
+    },
+    {
+      "tool": "Runway",
+      "slug": "runway",
+      "fact": "Monthly price",
+      "value": "$15",
+      "as_of": "2026-12-05",
+      "source_url": "https://runwayml.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Runway",
+      "slug": "runway",
+      "fact": "Price when billed yearly",
+      "value": "$12",
+      "as_of": "2026-12-05",
+      "source_url": "https://runwayml.com/pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "Runway",
+      "slug": "runway",
+      "fact": "Rank",
+      "value": "#1 for Best for Video",
+      "as_of": "2026-10-14",
+      "source_url": "https://rankedbytask.com/best/video",
+      "page_url": "https://rankedbytask.com/best/video"
+    },
+    {
+      "tool": "WellSaid",
+      "slug": "wellsaid",
+      "fact": "Free tier",
+      "value": "Free tier",
+      "as_of": "2026-10-30",
+      "source_url": "https://www.wellsaid.io/pricing",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    },
+    {
+      "tool": "WellSaid",
+      "slug": "wellsaid",
+      "fact": "Price",
+      "value": "Check site",
+      "as_of": "2026-12-07",
+      "source_url": "https://www.wellsaid.io/ai-voice-pricing",
+      "page_url": "https://rankedbytask.com/prices"
+    },
+    {
+      "tool": "WellSaid",
+      "slug": "wellsaid",
+      "fact": "Rank",
+      "value": "#2 for Best for AI Voice",
+      "as_of": "2026-10-30",
+      "source_url": "https://rankedbytask.com/best/ai-voice",
+      "page_url": "https://rankedbytask.com/best/ai-voice"
+    }
+  ]
+}

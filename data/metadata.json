@@ -1,0 +1,101 @@
+{
+  "retrieved_at": "2026-12-29T20:45:28-06:00",
+  "retrieved_date": "2026-12-29",
+  "timezone": "America/Swift_Current",
+  "attribution": "Ranked By Task, https://rankedbytask.com",
+  "license": "CC BY 4.0",
+  "sources": {
+    "rankings": {
+      "url": "https://rankedbytask.com/rankings.json",
+      "source_updated": "2026-11-06",
+      "saved_json_sha256": "c4681607227c0d213aadd066921f19458812f6d5913515fb0f036579e4411fca"
+    },
+    "prices": {
+      "url": "https://rankedbytask.com/api/v1/prices",
+      "source_updated": null,
+      "saved_json_sha256": "b4b076573d5cb7d010fc29610fe02b1ec65b9e9fa3aaa4e2cab3e5776c7b512c"
+    },
+    "price-events": {
+      "url": "https://rankedbytask.com/price-changes.json",
+      "source_updated": "2026-12-13",
+      "saved_json_sha256": "1d066725e428fa3cc725f051dc02638a6a9d13415da4b37be8afefa2d60d3301"
+    },
+    "facts": {
+      "url": "https://rankedbytask.com/facts.json",
+      "source_updated": "2026-12-13",
+      "saved_json_sha256": "a275929d31086825aeaabb8887493ba05698aa598c79a5ef409168838468bb70"
+    },
+    "catalog": {
+      "url": "https://rankedbytask.com/open-data.json",
+      "source_updated": "2026-12-28",
+      "saved_json_sha256": "2a4d3dae4a8b84b57173e2b5dca744c6e01cf92837751be264c14fc2c53e8b04"
+    }
+  },
+  "datasets": {
+    "rankings": {
+      "rows": 42,
+      "fields": [
+        "task_slug",
+        "task_name",
+        "rank",
+        "tool_name",
+        "tool_slug",
+        "tool_url",
+        "task_url"
+      ]
+    },
+    "prices": {
+      "rows": 40,
+      "fields": [
+        "tool_name",
+        "tool_slug",
+        "plan",
+        "monthly_usd",
+        "annual_monthly_usd",
+        "per",
+        "checked",
+        "pricing_url",
+        "note",
+        "page_url",
+        "ranking_url"
+      ]
+    },
+    "price-events": {
+      "rows": 26,
+      "fields": [
+        "id",
+        "date",
+        "type",
+        "slug",
+        "name",
+        "summary",
+        "source",
+        "reviewUrl",
+        "pageUrl"
+      ]
+    },
+    "facts": {
+      "rows": 104,
+      "fields": [
+        "tool",
+        "slug",
+        "fact",
+        "value",
+        "as_of",
+        "source_url",
+        "page_url"
+      ]
+    },
+    "catalog": {
+      "rows": 78,
+      "fields": [
+        "id",
+        "title",
+        "category",
+        "url",
+        "description",
+        "page"
+      ]
+    }
+  }
+}

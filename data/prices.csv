@@ -1,0 +1,41 @@
+tool_name,tool_slug,plan,monthly_usd,annual_monthly_usd,per,checked,pricing_url,note,page_url,ranking_url
+Adobe Firefly,adobe-firefly,Firefly Standard,9.99,,,2026-12-06,https://www.adobe.com/products/firefly/plans.html,,https://rankedbytask.com/tools/adobe-firefly,https://rankedbytask.com/best/images
+Auphonic,auphonic,Auphonic S,13,11,,2026-12-07,https://auphonic.com/pricing,,https://rankedbytask.com/tools/auphonic,https://rankedbytask.com/best/podcast-editing
+Brandmark,brandmark,,,,,2026-12-07,https://brandmark.io/pricing/,,https://rankedbytask.com/tools/brandmark,https://rankedbytask.com/best/logo-design
+Canva,canva,,,,,2026-12-07,https://www.canva.com/pricing/,,https://rankedbytask.com/tools/canva,https://rankedbytask.com/best/logo-design
+Cartesia,cartesia,Pro,5,,,2026-12-07,https://www.cartesia.ai/pricing,,https://rankedbytask.com/tools/cartesia,https://rankedbytask.com/best/ai-voice
+ChatGPT,chatgpt,Plus,20,,,2026-12-07,https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus,,https://rankedbytask.com/tools/chatgpt,https://rankedbytask.com/best/writing
+Claude,claude,Pro,20,17,,2026-12-07,https://claude.com/pricing,,https://rankedbytask.com/tools/claude,https://rankedbytask.com/best/writing
+Claude Code,claude-code,Pro,20,17,,2026-12-07,https://claude.com/pricing,,https://rankedbytask.com/tools/claude-code,https://rankedbytask.com/best/vibe-coding
+Cleanvoice,cleanvoice,10 hours,11,,,2026-12-07,https://cleanvoice.ai/pricing/,,https://rankedbytask.com/tools/cleanvoice,https://rankedbytask.com/best/podcast-editing
+Consensus,consensus,,,,,2026-12-07,https://consensus.app/pricing/,,https://rankedbytask.com/tools/consensus,https://rankedbytask.com/best/research
+CrewAI,crewai,,,,,2026-12-07,https://crewai.com/pricing,,https://rankedbytask.com/tools/crewai,https://rankedbytask.com/best/agent-builder
+Cursor (now Grok Build),cursor,Grok Build (formerly Cursor) - Plus,8,,,2026-12-13,https://grok.com/help/account-and-billing/pricing,"Full agent features (cloud agents, third-party models) need Premium at $30 a month. Plus is also listed at $80 a year.",https://rankedbytask.com/tools/cursor,https://rankedbytask.com/best/vibe-coding
+Descript,descript,Hobbyist,24,16,,2026-12-07,https://www.descript.com/pricing,,https://rankedbytask.com/tools/descript,https://rankedbytask.com/best/podcast-editing
+Dust,dust,,,,,2026-12-07,https://dust.tt/home/pricing,,https://rankedbytask.com/tools/dust,https://rankedbytask.com/best/agent-builder
+ElevenLabs,elevenlabs,Starter,6,5,,2026-12-07,https://elevenlabs.io/pricing,,https://rankedbytask.com/tools/elevenlabs,https://rankedbytask.com/best/ai-voice
+Elicit,elicit,Plus,,11,user,2026-12-07,https://elicit.com/pricing,,https://rankedbytask.com/tools/elicit,https://rankedbytask.com/best/research
+Flux,flux,,,,,2026-12-07,https://bfl.ai/pricing,,https://rankedbytask.com/tools/flux,https://rankedbytask.com/best/images
+Gemini,gemini,Google AI Plus,4.99,,,2026-12-05,https://one.google.com/about/google-ai-plans/,,https://rankedbytask.com/tools/gemini,https://rankedbytask.com/best/writing
+GitHub Copilot,github-copilot,Pro,10,,,2026-12-07,https://github.com/features/copilot/plans,,https://rankedbytask.com/tools/github-copilot,https://rankedbytask.com/best/vibe-coding
+Google Veo,google-veo,Google AI Plus,4.99,,,2026-12-05,https://one.google.com/about/google-ai-plans/,,https://rankedbytask.com/tools/google-veo,https://rankedbytask.com/best/video
+Grammarly,grammarly,Pro,30,12,,2026-12-07,https://www.grammarly.com/plans,,https://rankedbytask.com/tools/grammarly,https://rankedbytask.com/best/writing
+Ideogram,ideogram,Plus,20,15,,2026-12-06,https://ideogram.ai/pricing,,https://rankedbytask.com/tools/ideogram,https://rankedbytask.com/best/images
+Kling,kling,Standard,,6.6,,2026-12-05,https://klingai.com/membership/membership-plan,,https://rankedbytask.com/tools/kling,https://rankedbytask.com/best/video
+LangGraph,langgraph,,,,,2026-12-07,https://www.langchain.com/pricing,,https://rankedbytask.com/tools/langgraph,https://rankedbytask.com/best/agent-builder
+LOGO.com,logo-com,,,,,2026-12-07,https://logo.com/logo-plans,,https://rankedbytask.com/tools/logo-com,https://rankedbytask.com/best/logo-design
+Looka,looka,,,,,2026-12-12,https://looka.com/pricing,,https://rankedbytask.com/tools/looka,https://rankedbytask.com/best/logo-design
+Luma,luma,Plus,30,25,,2026-12-05,https://lumalabs.ai/pricing,,https://rankedbytask.com/tools/luma,https://rankedbytask.com/best/video
+Midjourney,midjourney,Basic,10,8,,2026-12-06,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans,,https://rankedbytask.com/tools/midjourney,https://rankedbytask.com/best/images
+Murf,murf,,,,,2026-12-07,https://murf.ai/pricing,,https://rankedbytask.com/tools/murf,https://rankedbytask.com/best/ai-voice
+n8n,n8n,Starter,24,20,,2026-12-12,https://n8n.io/pricing/,,https://rankedbytask.com/tools/n8n,https://rankedbytask.com/best/agent-builder
+NotebookLM,notebooklm,,,,,2026-12-07,https://notebook.google/plans,,https://rankedbytask.com/tools/notebooklm,https://rankedbytask.com/best/research
+Notion AI,notion-ai,Plus,12,10,seat,2026-12-07,https://www.notion.com/pricing,,https://rankedbytask.com/tools/notion-ai,https://rankedbytask.com/best/writing
+OpenAI Codex,openai-codex,Plus,20,,,2026-12-07,https://openai.com/codex/,,https://rankedbytask.com/tools/openai-codex,https://rankedbytask.com/best/vibe-coding
+Perplexity,perplexity,,,,,2026-12-07,https://www.perplexity.ai/pro,,https://rankedbytask.com/tools/perplexity,https://rankedbytask.com/best/research
+Pika,pika,Starter,10,8,,2026-12-05,https://pika.art/pricing,,https://rankedbytask.com/tools/pika,https://rankedbytask.com/best/video
+Relevance AI,relevance-ai,,,,,2026-12-07,https://relevanceai.com/pricing,,https://rankedbytask.com/tools/relevance-ai,https://rankedbytask.com/best/agent-builder
+Replit Agent,replit,Core,20,18,,2026-12-07,https://replit.com/pricing,,https://rankedbytask.com/tools/replit,https://rankedbytask.com/best/vibe-coding
+Riverside,riverside,Pro,29,24,,2026-12-07,https://riverside.com/pricing,,https://rankedbytask.com/tools/riverside,https://rankedbytask.com/best/podcast-editing
+Runway,runway,Standard,15,12,,2026-12-05,https://runwayml.com/pricing,,https://rankedbytask.com/tools/runway,https://rankedbytask.com/best/video
+WellSaid,wellsaid,,,,,2026-12-07,https://www.wellsaid.io/ai-voice-pricing,,https://rankedbytask.com/tools/wellsaid,https://rankedbytask.com/best/ai-voice

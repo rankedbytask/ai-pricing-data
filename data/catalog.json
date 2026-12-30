@@ -1,0 +1,626 @@
+[
+  {
+    "id": "rankings",
+    "title": "Rankings JSON",
+    "category": "core",
+    "url": "https://rankedbytask.com/rankings.json",
+    "description": "Every ranked task and the tools in editorial rank order.",
+    "page": "https://rankedbytask.com/how-we-rank"
+  },
+  {
+    "id": "facts",
+    "title": "Facts JSON",
+    "category": "core",
+    "url": "https://rankedbytask.com/facts.json",
+    "description": "Dated facts for ranked tools: prices, free tiers when recorded, and jobs where the tool ranks.",
+    "page": "https://rankedbytask.com/facts"
+  },
+  {
+    "id": "api-jobs",
+    "title": "Jobs API",
+    "category": "core",
+    "url": "https://rankedbytask.com/api/v1/jobs",
+    "description": "Lists each ranked job, its slug, and its public ranking page.",
+    "page": "https://rankedbytask.com/developers"
+  },
+  {
+    "id": "api-rankings",
+    "title": "Rankings API",
+    "category": "core",
+    "url": "https://rankedbytask.com/api/v1/rankings?job=podcast-editing",
+    "description": "Ranked tools for one job slug, with a one-line reason and vendor URL.",
+    "page": "https://rankedbytask.com/developers"
+  },
+  {
+    "id": "api-pick",
+    "title": "Pick API",
+    "category": "core",
+    "url": "https://rankedbytask.com/api/v1/pick?q=edit%20a%20podcast",
+    "description": "Matches a plain-language task the same way as /pick and returns the top 3 tools.",
+    "page": "https://rankedbytask.com/pick"
+  },
+  {
+    "id": "api-prices",
+    "title": "Prices API",
+    "category": "core",
+    "url": "https://rankedbytask.com/api/v1/prices",
+    "description": "Main paid individual plan for each ranked tool, with recorded US dollar prices.",
+    "page": "https://rankedbytask.com/prices"
+  },
+  {
+    "id": "api-stack",
+    "title": "Stack API",
+    "category": "core",
+    "url": "https://rankedbytask.com/api/v1/stack?jobs=writing,video,images",
+    "description": "The #1 tool and runner-up for each requested job, plus a monthly total from recorded prices.",
+    "page": "https://rankedbytask.com/stack"
+  },
+  {
+    "id": "openapi",
+    "title": "OpenAPI document",
+    "category": "core",
+    "url": "https://rankedbytask.com/openapi.json",
+    "description": "Machine-readable description of the public read-only API.",
+    "page": "https://rankedbytask.com/developers"
+  },
+  {
+    "id": "open-data",
+    "title": "Open data catalog",
+    "category": "core",
+    "url": "https://rankedbytask.com/open-data.json",
+    "description": "This catalog of public Ranked By Task JSON endpoints.",
+    "page": "https://rankedbytask.com/open-data"
+  },
+  {
+    "id": "server",
+    "title": "MCP registry card",
+    "category": "core",
+    "url": "https://rankedbytask.com/server.json",
+    "description": "MCP registry card for the Ranked By Task remote server.",
+    "page": "https://rankedbytask.com/developers"
+  },
+  {
+    "id": "mcp-well-known",
+    "title": "Well-known MCP card",
+    "category": "core",
+    "url": "https://rankedbytask.com/.well-known/mcp.json",
+    "description": "The same MCP registry card published at the well-known path.",
+    "page": "https://rankedbytask.com/developers"
+  },
+  {
+    "id": "security-certifications",
+    "title": "Security certifications JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/security-certifications.json",
+    "description": "SOC 2, ISO 27001, and other recorded certification statements.",
+    "page": "https://rankedbytask.com/security-certifications"
+  },
+  {
+    "id": "zero-data-retention",
+    "title": "Zero Data Retention JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/zero-data-retention.json",
+    "description": "Official Zero Data Retention statements for APIs and apps.",
+    "page": "https://rankedbytask.com/zero-data-retention"
+  },
+  {
+    "id": "dpa",
+    "title": "DPA JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/dpa.json",
+    "description": "Published DPA pages, access, SCC or GDPR transfer terms, and legal URLs.",
+    "page": "https://rankedbytask.com/dpa"
+  },
+  {
+    "id": "hipaa",
+    "title": "HIPAA and BAA JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/hipaa.json",
+    "description": "Official HIPAA statements, BAA availability, named tiers, and excluded plans.",
+    "page": "https://rankedbytask.com/hipaa"
+  },
+  {
+    "id": "sso",
+    "title": "SSO and SCIM JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/sso.json",
+    "description": "SSO, SCIM, identity providers, and the plans those pages name.",
+    "page": "https://rankedbytask.com/sso"
+  },
+  {
+    "id": "audit-logs",
+    "title": "Audit logs JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/audit-logs.json",
+    "description": "Published audit logs, named plans, export, and retention statements.",
+    "page": "https://rankedbytask.com/audit-logs"
+  },
+  {
+    "id": "data-retention",
+    "title": "Data retention JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/data-retention.json",
+    "description": "How long official pages say chats, files, and accounts are kept.",
+    "page": "https://rankedbytask.com/data-retention"
+  },
+  {
+    "id": "data-residency",
+    "title": "Data residency JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/data-residency.json",
+    "description": "Default region, region choice, and the plans those pages name.",
+    "page": "https://rankedbytask.com/data-residency"
+  },
+  {
+    "id": "sign-in-options",
+    "title": "Sign-in options JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/sign-in-options.json",
+    "description": "Email, Google, Apple, passkey, MFA, and SSO sign-in statements.",
+    "page": "https://rankedbytask.com/sign-in-options"
+  },
+  {
+    "id": "team-plans",
+    "title": "Team plans JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/team-plans.json",
+    "description": "Team plan names, recorded prices, seats, training notes, and admin controls.",
+    "page": "https://rankedbytask.com/team-plans"
+  },
+  {
+    "id": "api-access",
+    "title": "API access JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/api-access.json",
+    "description": "Whether a developer API is published, billing, free access, and docs.",
+    "page": "https://rankedbytask.com/api-access"
+  },
+  {
+    "id": "mcp-support",
+    "title": "MCP support JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/mcp-support.json",
+    "description": "MCP client and server support, transport, and named plans.",
+    "page": "https://rankedbytask.com/mcp-support"
+  },
+  {
+    "id": "file-uploads",
+    "title": "File uploads JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/file-uploads.json",
+    "description": "Recorded file types, size, count, and plan notes for uploads.",
+    "page": "https://rankedbytask.com/file-uploads"
+  },
+  {
+    "id": "limits",
+    "title": "File limits JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/limits.json",
+    "description": "Recorded PDF, image, audio, and context limits.",
+    "page": "https://rankedbytask.com/limits"
+  },
+  {
+    "id": "usage-limits",
+    "title": "Usage limits JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/usage-limits.json",
+    "description": "Recorded message, image, video, credit, rate, and reset limits.",
+    "page": "https://rankedbytask.com/usage-limits"
+  },
+  {
+    "id": "no-signup",
+    "title": "No signup JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/no-signup.json",
+    "description": "Login, free-account, card, and guest-limit statements.",
+    "page": "https://rankedbytask.com/no-signup"
+  },
+  {
+    "id": "context-windows",
+    "title": "Context windows JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/context-windows.json",
+    "description": "Input windows, max output tokens, file limits, and page equivalents.",
+    "page": "https://rankedbytask.com/context-windows"
+  },
+  {
+    "id": "offline-mode",
+    "title": "Offline mode JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/offline-mode.json",
+    "description": "Cloud-only, partial offline, and full local statements, with hardware notes.",
+    "page": "https://rankedbytask.com/offline-mode"
+  },
+  {
+    "id": "byok",
+    "title": "BYOK JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/byok.json",
+    "description": "Supported model providers, plan tier, platform subscription, and privacy or billing caveats.",
+    "page": "https://rankedbytask.com/byok"
+  },
+  {
+    "id": "rbac",
+    "title": "RBAC JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/rbac.json",
+    "description": "Built-in roles, custom roles, groups, SCIM, and admin controls.",
+    "page": "https://rankedbytask.com/rbac"
+  },
+  {
+    "id": "subprocessors",
+    "title": "Subprocessors JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/subprocessors.json",
+    "description": "Published subprocessor lists, change notices, named cloud or model subprocessors, and official pages.",
+    "page": "https://rankedbytask.com/subprocessors"
+  },
+  {
+    "id": "ip-allowlist",
+    "title": "IP allowlist JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/ip-allowlist.json",
+    "description": "IP allowlisting, plan tier, private networking or VPC, and caveats.",
+    "page": "https://rankedbytask.com/ip-allowlist"
+  },
+  {
+    "id": "cmek",
+    "title": "CMEK JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/cmek.json",
+    "description": "Customer-managed encryption keys, named KMS, plan tier, and caveats.",
+    "page": "https://rankedbytask.com/cmek"
+  },
+  {
+    "id": "ip-indemnity",
+    "title": "IP indemnity JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/ip-indemnity.json",
+    "description": "Copyright and IP indemnity coverage, plan tier, exclusions, and official terms.",
+    "page": "https://rankedbytask.com/ip-indemnity"
+  },
+  {
+    "id": "scim",
+    "title": "SCIM JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/scim.json",
+    "description": "SCIM provisioning and deprovisioning, plan tier, identity providers, and group sync.",
+    "page": "https://rankedbytask.com/scim"
+  },
+  {
+    "id": "fedramp",
+    "title": "FedRAMP JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/fedramp.json",
+    "description": "FedRAMP and government-cloud authorization level, named product, boundary, and caveats.",
+    "page": "https://rankedbytask.com/fedramp"
+  },
+  {
+    "id": "ferpa",
+    "title": "FERPA JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/ferpa.json",
+    "description": "FERPA, COPPA, education plan, training opt-out, and age or consent notes.",
+    "page": "https://rankedbytask.com/ferpa"
+  },
+  {
+    "id": "data-export",
+    "title": "Data export JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/data-export.json",
+    "description": "Export formats, self-serve or admin access, turnaround and limits, and Compliance or admin export.",
+    "page": "https://rankedbytask.com/data-export"
+  },
+  {
+    "id": "mfa",
+    "title": "MFA JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/mfa.json",
+    "description": "Authenticator apps, passkeys and security keys, SMS codes, and workspace MFA enforcement.",
+    "page": "https://rankedbytask.com/mfa"
+  },
+  {
+    "id": "sla",
+    "title": "SLA JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/sla.json",
+    "description": "Published uptime, status page, service credits, and eligible enterprise or API tier.",
+    "page": "https://rankedbytask.com/sla"
+  },
+  {
+    "id": "eu-ai-act",
+    "title": "EU AI Act JSON",
+    "category": "enterprise",
+    "url": "https://rankedbytask.com/eu-ai-act.json",
+    "description": "GPAI Code of Practice status, official EU AI Act pages, transparency disclosures, and EU residency or DPA notes.",
+    "page": "https://rankedbytask.com/eu-ai-act"
+  },
+  {
+    "id": "prompt-caching",
+    "title": "Prompt caching JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/prompt-caching.json",
+    "description": "Caching mode, cache-read discount, cache-write rate, minimum tokens, and TTL.",
+    "page": "https://rankedbytask.com/prompt-caching"
+  },
+  {
+    "id": "batch-api",
+    "title": "Batch API JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/batch-api.json",
+    "description": "Batch discount, turnaround window, request and file limits, and prompt-caching notes.",
+    "page": "https://rankedbytask.com/batch-api"
+  },
+  {
+    "id": "structured-outputs",
+    "title": "Structured outputs JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/structured-outputs.json",
+    "description": "Strict JSON Schema versus JSON mode, streaming, strict tool schemas, and schema limits.",
+    "page": "https://rankedbytask.com/structured-outputs"
+  },
+  {
+    "id": "fine-tuning",
+    "title": "Fine-tuning JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/fine-tuning.json",
+    "description": "First-party fine-tuning availability, methods, eligible models, and published training prices.",
+    "page": "https://rankedbytask.com/fine-tuning"
+  },
+  {
+    "id": "rate-limits",
+    "title": "Rate limits JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/rate-limits.json",
+    "description": "Usage tiers, rate-limit dimensions, how limits increase, and cache or batch notes.",
+    "page": "https://rankedbytask.com/rate-limits"
+  },
+  {
+    "id": "web-search",
+    "title": "Web search JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/web-search.json",
+    "description": "Built-in web search, named plans, citations, and toggles.",
+    "page": "https://rankedbytask.com/web-search"
+  },
+  {
+    "id": "deep-research",
+    "title": "Deep research JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/deep-research.json",
+    "description": "Deep research features, plans, caps, and export notes.",
+    "page": "https://rankedbytask.com/deep-research"
+  },
+  {
+    "id": "memory",
+    "title": "Memory JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/memory.json",
+    "description": "What official pages say tools remember, defaults, and controls.",
+    "page": "https://rankedbytask.com/memory"
+  },
+  {
+    "id": "temporary-chat",
+    "title": "Temporary chat JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/temporary-chat.json",
+    "description": "Temporary chat features, history, memory, training, and retention notes.",
+    "page": "https://rankedbytask.com/temporary-chat"
+  },
+  {
+    "id": "custom-instructions",
+    "title": "Custom instructions JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/custom-instructions.json",
+    "description": "Custom instruction features, reach, limits, editing, and plans.",
+    "page": "https://rankedbytask.com/custom-instructions"
+  },
+  {
+    "id": "projects",
+    "title": "Projects JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/projects.json",
+    "description": "Project features, what they hold, extras, sharing, and plans.",
+    "page": "https://rankedbytask.com/projects"
+  },
+  {
+    "id": "voice-mode",
+    "title": "Voice mode JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/voice-mode.json",
+    "description": "Voice features, platforms, camera, saving, and plans.",
+    "page": "https://rankedbytask.com/voice-mode"
+  },
+  {
+    "id": "integrations",
+    "title": "Integrations JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/integrations.json",
+    "description": "Recorded app connections such as Drive, Gmail, Slack, and GitHub.",
+    "page": "https://rankedbytask.com/integrations"
+  },
+  {
+    "id": "browser-extensions",
+    "title": "Browser extensions JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/browser-extensions.json",
+    "description": "Official Chrome, Edge, Firefox, and Safari extensions.",
+    "page": "https://rankedbytask.com/browser-extensions"
+  },
+  {
+    "id": "mobile-apps",
+    "title": "Mobile apps JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/mobile-apps.json",
+    "description": "Official iOS, iPadOS, and Android apps.",
+    "page": "https://rankedbytask.com/mobile-apps"
+  },
+  {
+    "id": "desktop-apps",
+    "title": "Desktop apps JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/desktop-apps.json",
+    "description": "Official macOS, Windows, and Linux apps.",
+    "page": "https://rankedbytask.com/desktop-apps"
+  },
+  {
+    "id": "languages",
+    "title": "Languages JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/languages.json",
+    "description": "Interface, output, voice, and Spanish-language notes.",
+    "page": "https://rankedbytask.com/languages"
+  },
+  {
+    "id": "countries",
+    "title": "Countries JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/countries.json",
+    "description": "Supported countries, exclusions, Canada notes, and plans.",
+    "page": "https://rankedbytask.com/countries"
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/accessibility.json",
+    "description": "Screen reader, keyboard, captions, contrast, and conformance notes.",
+    "page": "https://rankedbytask.com/accessibility"
+  },
+  {
+    "id": "shared-links",
+    "title": "Shared links JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/shared-links.json",
+    "description": "Whether shared chat links exist, audience, search indexing, and revoke controls.",
+    "page": "https://rankedbytask.com/shared-links"
+  },
+  {
+    "id": "watermarks",
+    "title": "Watermarks JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/watermarks.json",
+    "description": "Invisible and visible watermarks, credentials, free-plan notes, and removal.",
+    "page": "https://rankedbytask.com/watermarks"
+  },
+  {
+    "id": "glossary",
+    "title": "Glossary JSON",
+    "category": "capabilities",
+    "url": "https://rankedbytask.com/glossary.json",
+    "description": "AI tool glossary terms, definitions, examples, and related tools.",
+    "page": "https://rankedbytask.com/glossary"
+  },
+  {
+    "id": "payment-methods",
+    "title": "Payment methods JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/payment-methods.json",
+    "description": "Cards, PayPal, app stores, invoices, prepaid, and country notes.",
+    "page": "https://rankedbytask.com/payment-methods"
+  },
+  {
+    "id": "invoices",
+    "title": "Invoices JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/invoices.json",
+    "description": "Invoice history, emailed receipts, business invoices, and app-store billing.",
+    "page": "https://rankedbytask.com/invoices"
+  },
+  {
+    "id": "refund-policies",
+    "title": "Refund policies JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/refund-policies.json",
+    "description": "Recorded refund rules, statutory notes, store refunds, and request paths.",
+    "page": "https://rankedbytask.com/refund-policies"
+  },
+  {
+    "id": "cancel-subscription",
+    "title": "Cancel subscription JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/cancel-subscription.json",
+    "description": "Cancel paths, store billing, access after cancel, and account deletion.",
+    "page": "https://rankedbytask.com/cancel-subscription"
+  },
+  {
+    "id": "delete-account",
+    "title": "Delete account JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/delete-account.json",
+    "description": "Account deletion steps, what is deleted, waiting periods, and prep notes.",
+    "page": "https://rankedbytask.com/delete-account"
+  },
+  {
+    "id": "free-trials",
+    "title": "Free trials JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/free-trials.json",
+    "description": "Whether a trial is offered, length, card requirement, renewal, and how to avoid charges.",
+    "page": "https://rankedbytask.com/free-trials"
+  },
+  {
+    "id": "annual-discounts",
+    "title": "Annual discounts JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/annual-discounts.json",
+    "description": "Annual billing, recorded savings, terms, and the monthly comparison.",
+    "page": "https://rankedbytask.com/annual-discounts"
+  },
+  {
+    "id": "student-discounts",
+    "title": "Student discounts JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/student-discounts.json",
+    "description": "Student offers, recorded prices, who qualifies, and terms.",
+    "page": "https://rankedbytask.com/student-discounts"
+  },
+  {
+    "id": "nonprofit-discounts",
+    "title": "Nonprofit discounts JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/nonprofit-discounts.json",
+    "description": "Nonprofit programs, recorded prices, who qualifies, and plan scope.",
+    "page": "https://rankedbytask.com/nonprofit-discounts"
+  },
+  {
+    "id": "family-plans",
+    "title": "Family plans JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/family-plans.json",
+    "description": "Family plans, member limits, caveats, and sharing notes.",
+    "page": "https://rankedbytask.com/family-plans"
+  },
+  {
+    "id": "deals",
+    "title": "Deals JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/deals.json",
+    "description": "Current AI tool deals with source URLs and expiry dates.",
+    "page": "https://rankedbytask.com/deals"
+  },
+  {
+    "id": "new-year-ai-deals",
+    "title": "New Year AI deals JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/new-year-ai-deals.json",
+    "description": "January 2027 New Year AI deals with source URLs and expiry dates.",
+    "page": "https://rankedbytask.com/new-year-ai-deals"
+  },
+  {
+    "id": "awards-2026",
+    "title": "2026 awards JSON",
+    "category": "seasonal",
+    "url": "https://rankedbytask.com/awards/2026.json",
+    "description": "One winner per job from the rankings as of December 4, 2026.",
+    "page": "https://rankedbytask.com/awards/2026"
+  },
+  {
+    "id": "price-changes",
+    "title": "Price-change JSON",
+    "category": "core",
+    "url": "https://rankedbytask.com/price-changes.json",
+    "description": "Recorded AI price-log lines, verified price snapshots, and rank-change events.",
+    "page": "https://rankedbytask.com/price-changes"
+  }
+]

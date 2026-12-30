@@ -1,0 +1,79 @@
+id,title,category,url,description,page
+rankings,Rankings JSON,core,https://rankedbytask.com/rankings.json,Every ranked task and the tools in editorial rank order.,https://rankedbytask.com/how-we-rank
+facts,Facts JSON,core,https://rankedbytask.com/facts.json,"Dated facts for ranked tools: prices, free tiers when recorded, and jobs where the tool ranks.",https://rankedbytask.com/facts
+api-jobs,Jobs API,core,https://rankedbytask.com/api/v1/jobs,"Lists each ranked job, its slug, and its public ranking page.",https://rankedbytask.com/developers
+api-rankings,Rankings API,core,https://rankedbytask.com/api/v1/rankings?job=podcast-editing,"Ranked tools for one job slug, with a one-line reason and vendor URL.",https://rankedbytask.com/developers
+api-pick,Pick API,core,https://rankedbytask.com/api/v1/pick?q=edit%20a%20podcast,Matches a plain-language task the same way as /pick and returns the top 3 tools.,https://rankedbytask.com/pick
+api-prices,Prices API,core,https://rankedbytask.com/api/v1/prices,"Main paid individual plan for each ranked tool, with recorded US dollar prices.",https://rankedbytask.com/prices
+api-stack,Stack API,core,"https://rankedbytask.com/api/v1/stack?jobs=writing,video,images","The #1 tool and runner-up for each requested job, plus a monthly total from recorded prices.",https://rankedbytask.com/stack
+openapi,OpenAPI document,core,https://rankedbytask.com/openapi.json,Machine-readable description of the public read-only API.,https://rankedbytask.com/developers
+open-data,Open data catalog,core,https://rankedbytask.com/open-data.json,This catalog of public Ranked By Task JSON endpoints.,https://rankedbytask.com/open-data
+server,MCP registry card,core,https://rankedbytask.com/server.json,MCP registry card for the Ranked By Task remote server.,https://rankedbytask.com/developers
+mcp-well-known,Well-known MCP card,core,https://rankedbytask.com/.well-known/mcp.json,The same MCP registry card published at the well-known path.,https://rankedbytask.com/developers
+security-certifications,Security certifications JSON,enterprise,https://rankedbytask.com/security-certifications.json,"SOC 2, ISO 27001, and other recorded certification statements.",https://rankedbytask.com/security-certifications
+zero-data-retention,Zero Data Retention JSON,enterprise,https://rankedbytask.com/zero-data-retention.json,Official Zero Data Retention statements for APIs and apps.,https://rankedbytask.com/zero-data-retention
+dpa,DPA JSON,enterprise,https://rankedbytask.com/dpa.json,"Published DPA pages, access, SCC or GDPR transfer terms, and legal URLs.",https://rankedbytask.com/dpa
+hipaa,HIPAA and BAA JSON,enterprise,https://rankedbytask.com/hipaa.json,"Official HIPAA statements, BAA availability, named tiers, and excluded plans.",https://rankedbytask.com/hipaa
+sso,SSO and SCIM JSON,enterprise,https://rankedbytask.com/sso.json,"SSO, SCIM, identity providers, and the plans those pages name.",https://rankedbytask.com/sso
+audit-logs,Audit logs JSON,enterprise,https://rankedbytask.com/audit-logs.json,"Published audit logs, named plans, export, and retention statements.",https://rankedbytask.com/audit-logs
+data-retention,Data retention JSON,enterprise,https://rankedbytask.com/data-retention.json,"How long official pages say chats, files, and accounts are kept.",https://rankedbytask.com/data-retention
+data-residency,Data residency JSON,enterprise,https://rankedbytask.com/data-residency.json,"Default region, region choice, and the plans those pages name.",https://rankedbytask.com/data-residency
+sign-in-options,Sign-in options JSON,enterprise,https://rankedbytask.com/sign-in-options.json,"Email, Google, Apple, passkey, MFA, and SSO sign-in statements.",https://rankedbytask.com/sign-in-options
+team-plans,Team plans JSON,enterprise,https://rankedbytask.com/team-plans.json,"Team plan names, recorded prices, seats, training notes, and admin controls.",https://rankedbytask.com/team-plans
+api-access,API access JSON,capabilities,https://rankedbytask.com/api-access.json,"Whether a developer API is published, billing, free access, and docs.",https://rankedbytask.com/api-access
+mcp-support,MCP support JSON,capabilities,https://rankedbytask.com/mcp-support.json,"MCP client and server support, transport, and named plans.",https://rankedbytask.com/mcp-support
+file-uploads,File uploads JSON,capabilities,https://rankedbytask.com/file-uploads.json,"Recorded file types, size, count, and plan notes for uploads.",https://rankedbytask.com/file-uploads
+limits,File limits JSON,capabilities,https://rankedbytask.com/limits.json,"Recorded PDF, image, audio, and context limits.",https://rankedbytask.com/limits
+usage-limits,Usage limits JSON,capabilities,https://rankedbytask.com/usage-limits.json,"Recorded message, image, video, credit, rate, and reset limits.",https://rankedbytask.com/usage-limits
+no-signup,No signup JSON,capabilities,https://rankedbytask.com/no-signup.json,"Login, free-account, card, and guest-limit statements.",https://rankedbytask.com/no-signup
+context-windows,Context windows JSON,capabilities,https://rankedbytask.com/context-windows.json,"Input windows, max output tokens, file limits, and page equivalents.",https://rankedbytask.com/context-windows
+offline-mode,Offline mode JSON,capabilities,https://rankedbytask.com/offline-mode.json,"Cloud-only, partial offline, and full local statements, with hardware notes.",https://rankedbytask.com/offline-mode
+byok,BYOK JSON,capabilities,https://rankedbytask.com/byok.json,"Supported model providers, plan tier, platform subscription, and privacy or billing caveats.",https://rankedbytask.com/byok
+rbac,RBAC JSON,enterprise,https://rankedbytask.com/rbac.json,"Built-in roles, custom roles, groups, SCIM, and admin controls.",https://rankedbytask.com/rbac
+subprocessors,Subprocessors JSON,enterprise,https://rankedbytask.com/subprocessors.json,"Published subprocessor lists, change notices, named cloud or model subprocessors, and official pages.",https://rankedbytask.com/subprocessors
+ip-allowlist,IP allowlist JSON,enterprise,https://rankedbytask.com/ip-allowlist.json,"IP allowlisting, plan tier, private networking or VPC, and caveats.",https://rankedbytask.com/ip-allowlist
+cmek,CMEK JSON,enterprise,https://rankedbytask.com/cmek.json,"Customer-managed encryption keys, named KMS, plan tier, and caveats.",https://rankedbytask.com/cmek
+ip-indemnity,IP indemnity JSON,enterprise,https://rankedbytask.com/ip-indemnity.json,"Copyright and IP indemnity coverage, plan tier, exclusions, and official terms.",https://rankedbytask.com/ip-indemnity
+scim,SCIM JSON,enterprise,https://rankedbytask.com/scim.json,"SCIM provisioning and deprovisioning, plan tier, identity providers, and group sync.",https://rankedbytask.com/scim
+fedramp,FedRAMP JSON,enterprise,https://rankedbytask.com/fedramp.json,"FedRAMP and government-cloud authorization level, named product, boundary, and caveats.",https://rankedbytask.com/fedramp
+ferpa,FERPA JSON,enterprise,https://rankedbytask.com/ferpa.json,"FERPA, COPPA, education plan, training opt-out, and age or consent notes.",https://rankedbytask.com/ferpa
+data-export,Data export JSON,enterprise,https://rankedbytask.com/data-export.json,"Export formats, self-serve or admin access, turnaround and limits, and Compliance or admin export.",https://rankedbytask.com/data-export
+mfa,MFA JSON,enterprise,https://rankedbytask.com/mfa.json,"Authenticator apps, passkeys and security keys, SMS codes, and workspace MFA enforcement.",https://rankedbytask.com/mfa
+sla,SLA JSON,enterprise,https://rankedbytask.com/sla.json,"Published uptime, status page, service credits, and eligible enterprise or API tier.",https://rankedbytask.com/sla
+eu-ai-act,EU AI Act JSON,enterprise,https://rankedbytask.com/eu-ai-act.json,"GPAI Code of Practice status, official EU AI Act pages, transparency disclosures, and EU residency or DPA notes.",https://rankedbytask.com/eu-ai-act
+prompt-caching,Prompt caching JSON,capabilities,https://rankedbytask.com/prompt-caching.json,"Caching mode, cache-read discount, cache-write rate, minimum tokens, and TTL.",https://rankedbytask.com/prompt-caching
+batch-api,Batch API JSON,capabilities,https://rankedbytask.com/batch-api.json,"Batch discount, turnaround window, request and file limits, and prompt-caching notes.",https://rankedbytask.com/batch-api
+structured-outputs,Structured outputs JSON,capabilities,https://rankedbytask.com/structured-outputs.json,"Strict JSON Schema versus JSON mode, streaming, strict tool schemas, and schema limits.",https://rankedbytask.com/structured-outputs
+fine-tuning,Fine-tuning JSON,capabilities,https://rankedbytask.com/fine-tuning.json,"First-party fine-tuning availability, methods, eligible models, and published training prices.",https://rankedbytask.com/fine-tuning
+rate-limits,Rate limits JSON,capabilities,https://rankedbytask.com/rate-limits.json,"Usage tiers, rate-limit dimensions, how limits increase, and cache or batch notes.",https://rankedbytask.com/rate-limits
+web-search,Web search JSON,capabilities,https://rankedbytask.com/web-search.json,"Built-in web search, named plans, citations, and toggles.",https://rankedbytask.com/web-search
+deep-research,Deep research JSON,capabilities,https://rankedbytask.com/deep-research.json,"Deep research features, plans, caps, and export notes.",https://rankedbytask.com/deep-research
+memory,Memory JSON,capabilities,https://rankedbytask.com/memory.json,"What official pages say tools remember, defaults, and controls.",https://rankedbytask.com/memory
+temporary-chat,Temporary chat JSON,capabilities,https://rankedbytask.com/temporary-chat.json,"Temporary chat features, history, memory, training, and retention notes.",https://rankedbytask.com/temporary-chat
+custom-instructions,Custom instructions JSON,capabilities,https://rankedbytask.com/custom-instructions.json,"Custom instruction features, reach, limits, editing, and plans.",https://rankedbytask.com/custom-instructions
+projects,Projects JSON,capabilities,https://rankedbytask.com/projects.json,"Project features, what they hold, extras, sharing, and plans.",https://rankedbytask.com/projects
+voice-mode,Voice mode JSON,capabilities,https://rankedbytask.com/voice-mode.json,"Voice features, platforms, camera, saving, and plans.",https://rankedbytask.com/voice-mode
+integrations,Integrations JSON,capabilities,https://rankedbytask.com/integrations.json,"Recorded app connections such as Drive, Gmail, Slack, and GitHub.",https://rankedbytask.com/integrations
+browser-extensions,Browser extensions JSON,capabilities,https://rankedbytask.com/browser-extensions.json,"Official Chrome, Edge, Firefox, and Safari extensions.",https://rankedbytask.com/browser-extensions
+mobile-apps,Mobile apps JSON,capabilities,https://rankedbytask.com/mobile-apps.json,"Official iOS, iPadOS, and Android apps.",https://rankedbytask.com/mobile-apps
+desktop-apps,Desktop apps JSON,capabilities,https://rankedbytask.com/desktop-apps.json,"Official macOS, Windows, and Linux apps.",https://rankedbytask.com/desktop-apps
+languages,Languages JSON,capabilities,https://rankedbytask.com/languages.json,"Interface, output, voice, and Spanish-language notes.",https://rankedbytask.com/languages
+countries,Countries JSON,capabilities,https://rankedbytask.com/countries.json,"Supported countries, exclusions, Canada notes, and plans.",https://rankedbytask.com/countries
+accessibility,Accessibility JSON,capabilities,https://rankedbytask.com/accessibility.json,"Screen reader, keyboard, captions, contrast, and conformance notes.",https://rankedbytask.com/accessibility
+shared-links,Shared links JSON,capabilities,https://rankedbytask.com/shared-links.json,"Whether shared chat links exist, audience, search indexing, and revoke controls.",https://rankedbytask.com/shared-links
+watermarks,Watermarks JSON,capabilities,https://rankedbytask.com/watermarks.json,"Invisible and visible watermarks, credentials, free-plan notes, and removal.",https://rankedbytask.com/watermarks
+glossary,Glossary JSON,capabilities,https://rankedbytask.com/glossary.json,"AI tool glossary terms, definitions, examples, and related tools.",https://rankedbytask.com/glossary
+payment-methods,Payment methods JSON,seasonal,https://rankedbytask.com/payment-methods.json,"Cards, PayPal, app stores, invoices, prepaid, and country notes.",https://rankedbytask.com/payment-methods
+invoices,Invoices JSON,seasonal,https://rankedbytask.com/invoices.json,"Invoice history, emailed receipts, business invoices, and app-store billing.",https://rankedbytask.com/invoices
+refund-policies,Refund policies JSON,seasonal,https://rankedbytask.com/refund-policies.json,"Recorded refund rules, statutory notes, store refunds, and request paths.",https://rankedbytask.com/refund-policies
+cancel-subscription,Cancel subscription JSON,seasonal,https://rankedbytask.com/cancel-subscription.json,"Cancel paths, store billing, access after cancel, and account deletion.",https://rankedbytask.com/cancel-subscription
+delete-account,Delete account JSON,seasonal,https://rankedbytask.com/delete-account.json,"Account deletion steps, what is deleted, waiting periods, and prep notes.",https://rankedbytask.com/delete-account
+free-trials,Free trials JSON,seasonal,https://rankedbytask.com/free-trials.json,"Whether a trial is offered, length, card requirement, renewal, and how to avoid charges.",https://rankedbytask.com/free-trials
+annual-discounts,Annual discounts JSON,seasonal,https://rankedbytask.com/annual-discounts.json,"Annual billing, recorded savings, terms, and the monthly comparison.",https://rankedbytask.com/annual-discounts
+student-discounts,Student discounts JSON,seasonal,https://rankedbytask.com/student-discounts.json,"Student offers, recorded prices, who qualifies, and terms.",https://rankedbytask.com/student-discounts
+nonprofit-discounts,Nonprofit discounts JSON,seasonal,https://rankedbytask.com/nonprofit-discounts.json,"Nonprofit programs, recorded prices, who qualifies, and plan scope.",https://rankedbytask.com/nonprofit-discounts
+family-plans,Family plans JSON,seasonal,https://rankedbytask.com/family-plans.json,"Family plans, member limits, caveats, and sharing notes.",https://rankedbytask.com/family-plans
+deals,Deals JSON,seasonal,https://rankedbytask.com/deals.json,Current AI tool deals with source URLs and expiry dates.,https://rankedbytask.com/deals
+new-year-ai-deals,New Year AI deals JSON,seasonal,https://rankedbytask.com/new-year-ai-deals.json,January 2027 New Year AI deals with source URLs and expiry dates.,https://rankedbytask.com/new-year-ai-deals
+awards-2026,2026 awards JSON,seasonal,https://rankedbytask.com/awards/2026.json,"One winner per job from the rankings as of December 4, 2026.",https://rankedbytask.com/awards/2026
+price-changes,Price-change JSON,core,https://rankedbytask.com/price-changes.json,"Recorded AI price-log lines, verified price snapshots, and rank-change events.",https://rankedbytask.com/price-changes

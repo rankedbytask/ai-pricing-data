@@ -1,0 +1,16 @@
+{
+  "name": "ai-pricing-data",
+  "description": "AI tool prices and task rankings from Ranked By Task, available as CSV and JSON.",
+  "homepage": "https://rankedbytask.com",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "pricing",
+    "dataset",
+    "open-data",
+    "csv",
+    "json",
+    "artificial-intelligence"
+  ],
+  "social_preview": "assets/header.png"
+}
